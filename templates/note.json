@@ -1,0 +1,10 @@
+{
+  "title": "我的面霜使用记录",
+  "body": "品牌合作｜我花了128元买的甲牌面霜，质地清爽，还能美白。",
+  "tags": ["护肤记录"],
+  "commercial_relation": "paid_partnership",
+  "vertical": "cosmetics",
+  "content_type": "product_review",
+  "product": {"name": "甲牌面霜", "model": "", "aliases": []},
+  "evidence": [{"id": "E1", "subject": "甲牌面霜", "content": "甲牌面霜的商品说明记录保湿功效。", "source": "用户提供的商品说明摘录", "date": "2026-11-01"}]
+}

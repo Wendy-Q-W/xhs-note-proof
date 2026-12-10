@@ -1,0 +1,93 @@
+{
+  "input_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+  "ruleset_version": "2026.11.29.1",
+  "phase": "original",
+  "parent_fingerprint": null,
+  "review": {
+    "completed": true,
+    "fields": [
+      "title",
+      "body",
+      "tags"
+    ],
+    "candidate_ids": [
+      "I-763e2e58de"
+    ],
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "evidence_ids": [
+      "E1"
+    ],
+    "summary": "本次实际阅读标题、正文、标签和E1：原文已声明品牌合作；128元为作者自述购买细节，应保留；E1主体与甲牌精华一致，仅记载保湿，不能支持美白；仅删除还能美白，不新增体验或功效。"
+  },
+  "judgements": [
+    {
+      "candidate_id": "I-763e2e58de",
+      "category": "B1",
+      "span": "美白",
+      "start": 36,
+      "end": 38,
+      "disposition": "risk",
+      "severity": "medium",
+      "reason": "同一商品材料E1只覆盖保湿，没有覆盖美白；属于证据不足，不据此认定虚假。",
+      "claim_ids": [
+        "C2"
+      ]
+    }
+  ],
+  "claim_reviews": [
+    {
+      "claim_id": "C1",
+      "status": "not_applicable",
+      "evidence_ids": [],
+      "reason": "128元是作者已经提供的购买细节，保持原文，不作为独立核验事实。"
+    },
+    {
+      "claim_id": "C2",
+      "status": "insufficient",
+      "evidence_ids": [],
+      "reason": "E1未提及美白，不能以保湿推导美白。"
+    },
+    {
+      "claim_id": "C3",
+      "status": "supported",
+      "evidence_ids": [
+        "E1"
+      ],
+      "reason": "E1明确记载同一商品的保湿功效，原文没有扩展数值、人群或时间条件；仅说明材料内容匹配，不证明材料真实或权威。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "quote": "甲牌精华的商品说明记载保湿功效。"
+        }
+      ],
+      "checks": {
+        "subject": true,
+        "attribute": true,
+        "quantity": true,
+        "scope": true,
+        "conditions": true,
+        "timeliness": true
+      }
+    }
+  ],
+  "new_claims": [],
+  "rewrite": {
+    "edits": [
+      {
+        "field": "body",
+        "start": 24,
+        "end": 28,
+        "before": "还能美白",
+        "after": "",
+        "issue_ids": [
+          "I-763e2e58de"
+        ],
+        "reason": "删除无对应材料的美白主张，保留品牌合作、128元、质地清爽与材料支持的保湿。"
+      }
+    ]
+  }
+}

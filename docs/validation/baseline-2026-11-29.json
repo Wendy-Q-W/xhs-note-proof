@@ -1,0 +1,43 @@
+{
+  "skill": "xhs-note-proof",
+  "display_name": "种草有据",
+  "version": "1.0.0",
+  "validated_at": "2026-11-29",
+  "regression": {
+    "suite": "behavioral_regression",
+    "tests_run": 65,
+    "failures": 0,
+    "errors": 0,
+    "success": true,
+    "model_protocol_fixtures": "synthetic; not evidence of actual model execution",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "scope": "所列行为回归，不表示生产准确率或平台审核通过率"
+  },
+  "host_workflow": {
+    "host": "本次Codex会话",
+    "actual_host_review": true,
+    "input_type": "合成内容电商示例",
+    "original_semantic": "complete",
+    "rewrite_mode": "host_model",
+    "independent_recheck": "passed",
+    "independent_semantic": "complete",
+    "revised_body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。",
+    "scope": "实际运行宿主JSON桥接与独立复检；未冒充CodeArts、OfficeAce或平台审核验收"
+  },
+  "source_verification": {
+    "official_documents_checked": 3,
+    "checked_at": "2026-11-29",
+    "platform_transaction_rule": "pending_verification"
+  },
+  "packaging_limit": {
+    "maximum_files": 30,
+    "maximum_uncompressed_bytes": 40000000
+  },
+  "limits": [
+    "测试不是生产准确率、用户采纳率或平台通过率",
+    "文字输入；图像和文档先由宿主读取",
+    "材料真实性、产品备案和资质未独立验证",
+    "没有模型时仅完成规则与材料初步检查",
+    "CodeArts/OfficeAce实机和市场上传状态以用户实际回执为准"
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {"name": "商单局部修复：保留价格、质地和合作声明", "synthetic": true, "input": {"body": "品牌合作｜我花了128元买的甲牌面霜质地清爽还能美白。", "commercial_relation": "paid_partnership", "product": {"name": "甲牌面霜"}}},
+  {"name": "同一商品材料支持保湿，另一项美白仍缺证", "synthetic": true, "input": {"body": "甲牌精华美白且保湿。", "product": {"name": "甲牌精华"}, "evidence": [{"id": "E1", "subject": "甲牌精华", "content": "甲牌精华的报告仅支持保湿功效。", "source": "用户材料摘录"}]}},
+  {"name": "正常表达保留：教程序号与个人偏好", "synthetic": true, "input": {"body": "第一步先打开包装。这是我最喜欢的杯子。不要加陌生人微信。"}},
+  {"name": "材料冲突：毫克与克不是同一个量", "synthetic": true, "input": {"body": "甲牌饮品含10毫克维C。", "product": {"name": "甲牌饮品"}, "evidence": [{"id": "E1", "subject": "甲牌饮品", "content": "甲牌饮品含10克维C。", "source": "用户材料摘录"}]}},
+  {"name": "不同商品的报告不能相互背书", "synthetic": true, "input": {"body": "甲牌精华能够美白。", "product": {"name": "甲牌精华"}, "evidence": [{"id": "E1", "subject": "乙牌精华", "content": "乙牌精华的材料支持美白。", "source": "用户材料摘录"}]}},
+  {"name": "否定作用范围：不要犹豫仍在邀请购买", "synthetic": true, "input": {"body": "不要犹豫，加我微信购买课程。"}}
+]

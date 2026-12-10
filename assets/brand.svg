@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">种草有据 · xhs-note-proof</title>
+  <desc id="desc">内容电商笔记审校、材料核对与局部保真改写</desc>
+  <rect width="1000" height="240" rx="24" fill="#102e2b"/>
+  <circle cx="900" cy="-20" r="200" fill="#18453e"/>
+  <circle cx="1000" cy="240" r="150" fill="#1d5045"/>
+  <rect x="48" y="48" width="120" height="144" rx="18" fill="#eff8ed"/>
+  <path d="M75 83h62M75 107h44M75 131h29" stroke="#327061" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="143" cy="161" r="34" fill="#b8e78d"/>
+  <path d="m128 161 10 10 20-23" fill="none" stroke="#163b31" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#eff8ed" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+    <text x="210" y="102" font-size="43" font-weight="700">种草有据</text>
+    <text x="210" y="144" font-size="22" fill="#b8e78d">xhs-note-proof</text>
+    <text x="210" y="182" font-size="19" fill="#c1d7cf">内容电商笔记审校 · 材料核对 · 保真改写</text>
+  </g>
+</svg>

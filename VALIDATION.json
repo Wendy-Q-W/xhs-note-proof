@@ -1,0 +1,57 @@
+{
+  "skill": "xhs-note-proof",
+  "version": "1.1.0",
+  "validated_at": "2026-12-10",
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "local_checks": {
+    "source_json_links_metadata": {
+      "valid": true,
+      "errors": []
+    },
+    "unittest": {
+      "command": "python -m unittest discover -s tests -p \"test_*.py\"",
+      "tests_run": 73,
+      "behavioral_regression": 65,
+      "project_delivery": 8,
+      "failures": 0,
+      "errors": 0,
+      "success": true
+    },
+    "recorded_workflow": {
+      "execution_mode": "recorded_review_replay",
+      "recheck_status": "passed",
+      "invoked_model_this_run": false,
+      "original_host_review_date": "2026-11-29"
+    },
+    "skill_distribution": {
+      "verified": "extracted archive CLI demo and deterministic archive reproduction tested",
+      "platform_specific_variants": false
+    }
+  },
+  "github_actions": {
+    "status": "configured_not_run_in_user_repository",
+    "workflow": ".github/workflows/ci.yml",
+    "configured_systems": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "configured_python": [
+      "3.9",
+      "3.11",
+      "3.13"
+    ]
+  },
+  "historical_baseline": "docs/validation/baseline-2026-11-29.json",
+  "historical_host_workflow": "docs/validation/host-workflow-2026-11-29.json",
+  "official_sources_last_checked_at": "2026-11-29",
+  "limits": [
+    "本地检查不是生产准确率或平台审核通过率",
+    "协议单元测试夹具为合成内容；记录复现没有新模型调用",
+    "跨系统CI待上传后实际运行；本地实际环境见environment",
+    "平台交易规则原文仍待核实；规则来源未在本次仓库整理中重新核验"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "input_fingerprint": "2cf5a987dd55f06f68bb2f65dce301046b7fff1d88cb1be7bfbc6f15ff096abb",
+  "ruleset_version": "2026.11.29.1",
+  "phase": "recheck",
+  "parent_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+  "review": {
+    "completed": true,
+    "fields": [
+      "title",
+      "body",
+      "tags"
+    ],
+    "candidate_ids": [],
+    "claim_ids": [
+      "C1",
+      "C2"
+    ],
+    "evidence_ids": [
+      "E1"
+    ],
+    "summary": "已重新阅读改写后的标题、正文、标签和E1。美白断言已移除，未替换为另一功效；品牌合作、128元和质地清爽保留；保湿与E1同一商品的记载一致；未新增数量、资质、经历、联系方式或商业属性伪装，本次范围内未发现待处理项。"
+  },
+  "judgements": [],
+  "claim_reviews": [
+    {
+      "claim_id": "C1",
+      "status": "not_applicable",
+      "evidence_ids": [],
+      "reason": "作者自述的原有购买价格保持128元，没有新增或改动。"
+    },
+    {
+      "claim_id": "C2",
+      "status": "supported",
+      "evidence_ids": [
+        "E1"
+      ],
+      "reason": "改写版仅保留E1记载的同一商品保湿功效，未增加时间、人群或量化效果；材料真实性与权威性仍未独立核验。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "quote": "甲牌精华的商品说明记载保湿功效。"
+        }
+      ],
+      "checks": {
+        "subject": true,
+        "attribute": true,
+        "quantity": true,
+        "scope": true,
+        "conditions": true,
+        "timeliness": true
+      }
+    }
+  ],
+  "new_claims": []
+}

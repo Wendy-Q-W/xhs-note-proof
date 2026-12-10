@@ -1,0 +1,13 @@
+{
+  "name": "xhs-note-proof",
+  "display_name": "种草有据",
+  "version": "1.1.0",
+  "description": "小红书内容电商笔记审校、商品主张与材料核对、局部保真改写和独立复检。",
+  "python_requires": ">=3.9",
+  "runtime_dependencies": [],
+  "license": "MIT",
+  "entrypoint": "scripts/note_proof.py",
+  "skill_entrypoint": "SKILL.md",
+  "validation_command": "python -m unittest discover -s tests -p test_*.py",
+  "topics": ["agent-skills", "xiaohongshu", "ecommerce", "content-audit", "evidence-checking", "python"]
+}

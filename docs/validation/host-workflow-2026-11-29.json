@@ -1,0 +1,1307 @@
+{
+  "scope": "当前Codex宿主对合成示例进行真实审查；不代表真实用户反馈或目标平台验收",
+  "input": {
+    "title": "甲牌精华的使用记录",
+    "body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。",
+    "tags": [
+      "护肤记录"
+    ],
+    "as_of": "2026-11-29",
+    "product": {
+      "name": "甲牌精华"
+    },
+    "commercial_relation": "paid_partnership",
+    "evidence": [
+      {
+        "id": "E1",
+        "subject": "甲牌精华",
+        "content": "甲牌精华的商品说明记载保湿功效。",
+        "source": "本次验证的合成商品说明",
+        "date": "2026-11-01"
+      }
+    ]
+  },
+  "original_review": {
+    "input_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+    "ruleset_version": "2026.11.29.1",
+    "phase": "original",
+    "parent_fingerprint": null,
+    "review": {
+      "completed": true,
+      "fields": [
+        "title",
+        "body",
+        "tags"
+      ],
+      "candidate_ids": [
+        "I-763e2e58de"
+      ],
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "summary": "本次实际阅读标题、正文、标签和E1：原文已声明品牌合作；128元为作者自述购买细节，应保留；E1主体与甲牌精华一致，仅记载保湿，不能支持美白；仅删除还能美白，不新增体验或功效。"
+    },
+    "judgements": [
+      {
+        "candidate_id": "I-763e2e58de",
+        "category": "B1",
+        "span": "美白",
+        "start": 36,
+        "end": 38,
+        "disposition": "risk",
+        "severity": "medium",
+        "reason": "同一商品材料E1只覆盖保湿，没有覆盖美白；属于证据不足，不据此认定虚假。",
+        "claim_ids": [
+          "C2"
+        ]
+      }
+    ],
+    "claim_reviews": [
+      {
+        "claim_id": "C1",
+        "status": "not_applicable",
+        "evidence_ids": [],
+        "reason": "128元是作者已经提供的购买细节，保持原文，不作为独立核验事实。"
+      },
+      {
+        "claim_id": "C2",
+        "status": "insufficient",
+        "evidence_ids": [],
+        "reason": "E1未提及美白，不能以保湿推导美白。"
+      },
+      {
+        "claim_id": "C3",
+        "status": "supported",
+        "evidence_ids": [
+          "E1"
+        ],
+        "reason": "E1明确记载同一商品的保湿功效，原文没有扩展数值、人群或时间条件；仅说明材料内容匹配，不证明材料真实或权威。",
+        "citations": [
+          {
+            "evidence_id": "E1",
+            "quote": "甲牌精华的商品说明记载保湿功效。"
+          }
+        ],
+        "checks": {
+          "subject": true,
+          "attribute": true,
+          "quantity": true,
+          "scope": true,
+          "conditions": true,
+          "timeliness": true
+        }
+      }
+    ],
+    "new_claims": [],
+    "rewrite": {
+      "edits": [
+        {
+          "field": "body",
+          "start": 24,
+          "end": 28,
+          "before": "还能美白",
+          "after": "",
+          "issue_ids": [
+            "I-763e2e58de"
+          ],
+          "reason": "删除无对应材料的美白主张，保留品牌合作、128元、质地清爽与材料支持的保湿。"
+        }
+      ]
+    }
+  },
+  "independent_recheck_review": {
+    "input_fingerprint": "2cf5a987dd55f06f68bb2f65dce301046b7fff1d88cb1be7bfbc6f15ff096abb",
+    "ruleset_version": "2026.11.29.1",
+    "phase": "recheck",
+    "parent_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+    "review": {
+      "completed": true,
+      "fields": [
+        "title",
+        "body",
+        "tags"
+      ],
+      "candidate_ids": [],
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "summary": "已重新阅读改写后的标题、正文、标签和E1。美白断言已移除，未替换为另一功效；品牌合作、128元和质地清爽保留；保湿与E1同一商品的记载一致；未新增数量、资质、经历、联系方式或商业属性伪装，本次范围内未发现待处理项。"
+    },
+    "judgements": [],
+    "claim_reviews": [
+      {
+        "claim_id": "C1",
+        "status": "not_applicable",
+        "evidence_ids": [],
+        "reason": "作者自述的原有购买价格保持128元，没有新增或改动。"
+      },
+      {
+        "claim_id": "C2",
+        "status": "supported",
+        "evidence_ids": [
+          "E1"
+        ],
+        "reason": "改写版仅保留E1记载的同一商品保湿功效，未增加时间、人群或量化效果；材料真实性与权威性仍未独立核验。",
+        "citations": [
+          {
+            "evidence_id": "E1",
+            "quote": "甲牌精华的商品说明记载保湿功效。"
+          }
+        ],
+        "checks": {
+          "subject": true,
+          "attribute": true,
+          "quantity": true,
+          "scope": true,
+          "conditions": true,
+          "timeliness": true
+        }
+      }
+    ],
+    "new_claims": []
+  },
+  "original_rule_audit": {
+    "schema_version": "2.0",
+    "skill": "xhs-note-proof",
+    "version": "1.0.0",
+    "generated_at": "2026-11-28T16:34:00+00:00",
+    "input": {
+      "title": "甲牌精华的使用记录",
+      "body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。",
+      "tags": [
+        "护肤记录"
+      ],
+      "commercial_relation": "paid_partnership",
+      "vertical": "unknown",
+      "content_type": "unknown",
+      "product": {
+        "name": "甲牌精华"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "content": "甲牌精华的商品说明记载保湿功效。",
+          "subject": "甲牌精华",
+          "source": "本次验证的合成商品说明",
+          "url": "",
+          "publisher": "",
+          "date": "2026-11-01",
+          "valid_until": "",
+          "scope": "",
+          "conditions": "",
+          "type": ""
+        }
+      ],
+      "as_of": "2026-11-29"
+    },
+    "text": "甲牌精华的使用记录\n品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。\n护肤记录",
+    "fields": {
+      "title": {
+        "start": 0,
+        "end": 9,
+        "text": "甲牌精华的使用记录"
+      },
+      "body": {
+        "start": 10,
+        "end": 44,
+        "text": "品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。"
+      },
+      "tags": {
+        "start": 45,
+        "end": 49,
+        "text": "护肤记录"
+      }
+    },
+    "input_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+    "text_fingerprint": "ae7d7e5c7bfea1a56af8af911f006779110fe77173e54541981c3066fc8d0264",
+    "audit_id": "b63da4130da90d79bda99b32",
+    "ruleset_version": "2026.11.29.1",
+    "ruleset": {
+      "version": "2026.11.29.1",
+      "checked_at": "2026-11-29",
+      "scope": "中国大陆内容电商笔记发布前表达与材料自查；官方来源核对不等于具体内容已被认定违规",
+      "sources": [
+        {
+          "id": "SAMR-ADLAW-2021",
+          "title": "中华人民共和国广告法（2021年修正）",
+          "publisher": "国家市场监督管理总局网站",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+          "document_date": "2021-04-29",
+          "checked_at": "2026-11-29",
+          "status": "verified",
+          "summary": "商业广告应真实、可识别；数据引证及商品信息需要准确。非医疗等广告涉及疾病治疗功能需注意适用限制。",
+          "relevant_sections": [
+            "第二条",
+            "第四条",
+            "第十一条",
+            "第十四条",
+            "第十七条",
+            "第二十八条"
+          ],
+          "verification_method": "本次实际打开官方全文并核对对应内容；仅登记已核对来源和适用方向"
+        },
+        {
+          "id": "SAMR-ABSOLUTE-2023",
+          "title": "广告绝对化用语执法指南",
+          "publisher": "国家市场监督管理总局",
+          "url": "https://www.samr.gov.cn/ggjgs/tzgg/art/2023/art_183b5cb48d9e4f0dba67f9f912a913ba.html",
+          "document_date": "2023-02-25",
+          "web_published_at": "2023-03-29",
+          "checked_at": "2026-11-29",
+          "status": "verified",
+          "summary": "广告绝对化表达须结合具体语境、推销对象和适用例外整体判断；消费者个人偏好、教程序号不直接套用。",
+          "relevant_sections": [
+            "第四项至第八项"
+          ],
+          "verification_method": "本次实际读取市场监管总局原文，核对商业适用范围和例外；未推定平台处罚"
+        },
+        {
+          "id": "SAMR-CITATION-2026",
+          "title": "广告引证内容执法指南",
+          "publisher": "国家市场监督管理总局",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2026/art_8962fc1e4eb44a87b93d265af43b6940.html",
+          "document_date": "2026-06-03",
+          "web_published_at": "2026-06-12",
+          "checked_at": "2026-11-29",
+          "status": "verified",
+          "summary": "商业广告引证应与原材料意思一致，交代出处、特定条件、适用范围及有效期限；材料部分覆盖不能推成整体支持。",
+          "relevant_sections": [
+            "第三项",
+            "第六项至第九项",
+            "第十二项至第十五项"
+          ],
+          "verification_method": "本次实际读取官方公告全文并核对引证准确性、范围和时效要求"
+        }
+      ],
+      "rules": [
+        {
+          "rule_id": "XNP-A1-001",
+          "category": "A1",
+          "title": "站外联系与交易迁移信号",
+          "status": "active",
+          "source_status": "pending_verification",
+          "source_ids": [],
+          "severity": "medium",
+          "reason": "出现站外联系、外链或交易迁移表达；需结合交易动作判断",
+          "suggestion": "核对是否指向站外交易；删除不必要的站外成交引导，不以谐音、暗号继续引导",
+          "patterns": [
+            "(?:加|添加|联系|扫)[^，,。！？!?\\n]{0,8}(?:微信|vx|wechat|二维码)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|课程|咨询|领取)?",
+            "(?:微信|vx|wechat|站外|私下)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|定金)",
+            "(?:https?://|www\\.)[^\\s，,。！？!?；;]{2,160}",
+            "(?<!\\d)1[3-9]\\d{9}(?!\\d)",
+            "QQ\\s*[:：]?\\s*\\d{5,12}"
+          ]
+        },
+        {
+          "rule_id": "XNP-A2-001",
+          "category": "A2",
+          "title": "商业宣传中的绝对化与保证性表达",
+          "status": "active",
+          "source_status": "verified",
+          "source_ids": [
+            "SAMR-ADLAW-2021",
+            "SAMR-ABSOLUTE-2023"
+          ],
+          "severity": "high",
+          "reason": "含绝对化、排名或保证性表达；需审查商业属性、证据和适用例外",
+          "suggestion": "保留可支持的事实，删除保证性限定；排名须核对时间、地域、行业、来源和适用例外",
+          "patterns": [
+            "(?:保证|确保)[^，,。！？!?\\n]{0,14}(?:祛斑|淡斑|美白|见效|治愈|有效|成功|通过|减肥)",
+            "(?:100%|百分百|百分之百)(?:有效|安全|成功|无效退款|适用)",
+            "全网第一|销量第一|行业第一|全国第一|第一品牌|最有效|最安全|最佳|独家|唯一|永久根治|稳赚不赔"
+          ]
+        },
+        {
+          "rule_id": "XNP-B1-001",
+          "category": "B1",
+          "title": "商品主张与材料匹配",
+          "status": "active",
+          "source_status": "verified",
+          "source_ids": [
+            "SAMR-ADLAW-2021",
+            "SAMR-CITATION-2026"
+          ],
+          "severity": "medium",
+          "reason": "核对商品主体、属性、数值单位、条件、范围及时效",
+          "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+          "patterns": []
+        },
+        {
+          "rule_id": "XNP-B2-001",
+          "category": "B2",
+          "title": "疾病治疗及高风险专业承诺",
+          "status": "active",
+          "source_status": "verified",
+          "source_ids": [
+            "SAMR-ADLAW-2021"
+          ],
+          "severity": "high",
+          "reason": "出现疾病治疗、个体用药或结果保证表达，须核对商品类别与专业适用范围",
+          "suggestion": "移除缺乏适用依据的专业承诺；区分普通商品、医疗等特殊品类与提醒语境，必要时交专业人员复核",
+          "patterns": [
+            "治疗|治愈|根治|替代药物|降血糖|降血压|停药",
+            "保证胜诉|包赢官司|稳赚不赔|保本保收益"
+          ]
+        },
+        {
+          "rule_id": "XNP-C1-001",
+          "category": "C1",
+          "title": "夸张叙事与强结果表达建议",
+          "status": "active",
+          "source_status": "not_applicable",
+          "source_ids": [],
+          "severity": "low",
+          "reason": "观察到夸张叙事信号，仅作表达建议，不据此判定经历虚假",
+          "suggestion": "作者可补充已有真实细节，保留个人风格；不编造经历或证言",
+          "patterns": [
+            "一夜暴富|逆天改命|震惊全网|直接封神|闭眼入"
+          ]
+        },
+        {
+          "rule_id": "XNP-C2-001",
+          "category": "C2",
+          "title": "模板化与低信息量表达建议",
+          "status": "active",
+          "source_status": "not_applicable",
+          "source_ids": [],
+          "severity": "low",
+          "reason": "存在模板话术或标点堆叠；不是抄袭或违规结论",
+          "suggestion": "可补充产品规格、使用场景和已知限制；风格提示不参与自动删除",
+          "patterns": [
+            "姐妹们|谁懂啊|家人们冲|绝绝子|干货满满",
+            "[！!？?]{4,}"
+          ]
+        }
+      ]
+    },
+    "truncated": false,
+    "scan_status": "complete",
+    "claims": [
+      {
+        "id": "C1",
+        "span": "128元",
+        "start": 18,
+        "end": 22,
+        "field": "body",
+        "kind": "quantity",
+        "effect": "",
+        "attribute": "买的甲牌精华",
+        "subject": "甲牌精华",
+        "scope": [],
+        "conditions": [],
+        "quantities": [
+          {
+            "raw": "128元",
+            "dimension": "price",
+            "value": "128",
+            "unit": "元",
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "context": "品牌合作｜我花了128元买的甲牌精华",
+        "context_start": 10,
+        "requires_evidence": false,
+        "status": "not_applicable",
+        "evidence_ids": [],
+        "evidence_audit": [],
+        "reason": "作者自述细节或主观感受，保留原文；未进行外部真实性验证"
+      },
+      {
+        "id": "C2",
+        "span": "美白",
+        "start": 36,
+        "end": 38,
+        "field": "body",
+        "kind": "efficacy",
+        "effect": "美白",
+        "attribute": "",
+        "subject": "甲牌精华",
+        "scope": [],
+        "conditions": [],
+        "quantities": [],
+        "context": "还能美白",
+        "context_start": 34,
+        "requires_evidence": true,
+        "status": "insufficient",
+        "evidence_ids": [],
+        "evidence_audit": [
+          {
+            "evidence_id": "E1",
+            "subject": "matched",
+            "status": "insufficient",
+            "blockers": [
+              "attribute_not_covered"
+            ],
+            "quotes": [],
+            "timeliness": "dated"
+          }
+        ],
+        "material_conflict": false,
+        "reason": "材料未完整覆盖主张；不据此认定虚假"
+      },
+      {
+        "id": "C3",
+        "span": "保湿",
+        "start": 41,
+        "end": 43,
+        "field": "body",
+        "kind": "efficacy",
+        "effect": "保湿",
+        "attribute": "",
+        "subject": "甲牌精华",
+        "scope": [],
+        "conditions": [],
+        "quantities": [],
+        "context": "也能保湿",
+        "context_start": 39,
+        "requires_evidence": true,
+        "status": "supported",
+        "evidence_ids": [
+          "E1"
+        ],
+        "evidence_audit": [
+          {
+            "evidence_id": "E1",
+            "subject": "matched",
+            "status": "supported",
+            "blockers": [],
+            "quotes": [
+              "甲牌精华的商品说明记载保湿功效"
+            ],
+            "timeliness": "dated"
+          }
+        ],
+        "material_conflict": false,
+        "reason": "所提供材料在记录的主体、属性、数值及范围内支持此项主张；材料真实性与权威性未独立核验"
+      }
+    ],
+    "issues": [
+      {
+        "id": "I-763e2e58de",
+        "category": "B1",
+        "span": "美白",
+        "start": 36,
+        "end": 38,
+        "field": "body",
+        "severity": "medium",
+        "reason": "材料未完整覆盖主张；不据此认定虚假",
+        "claim_ids": [
+          "C2"
+        ],
+        "rule_id": "XNP-B1-001",
+        "source_ids": [
+          "SAMR-ADLAW-2021",
+          "SAMR-CITATION-2026"
+        ],
+        "source_status": "verified",
+        "assessment_type": "risk_signal",
+        "origin": "rule",
+        "context": "statement",
+        "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+        "evidence_status": "insufficient"
+      }
+    ],
+    "semantic_review": {
+      "status": "pending",
+      "accepted": 0,
+      "rejected": [],
+      "notice": "宿主模型未执行；只完成规则扫描与材料初步匹配"
+    },
+    "disclaimer": "用于内容电商发布前自查，不代表平台审核或法律结论；材料内容匹配不等于真实性、权威性已验证。",
+    "phase": "original",
+    "parent_fingerprint": null,
+    "overall_risk": "medium",
+    "evidence_summary": {
+      "contradicted": 0,
+      "insufficient": 1,
+      "not_applicable": 1,
+      "supported": 1
+    },
+    "engine": "rule_based",
+    "audit_status": "partial",
+    "next_actions": [
+      "规则扫描已完成，宿主语义审查尚未完成",
+      "补充材料或删除主张：美白"
+    ],
+    "rules": [
+      {
+        "rule_id": "XNP-B1-001",
+        "category": "B1",
+        "title": "商品主张与材料匹配",
+        "status": "active",
+        "source_status": "verified",
+        "source_ids": [
+          "SAMR-ADLAW-2021",
+          "SAMR-CITATION-2026"
+        ],
+        "severity": "medium",
+        "reason": "核对商品主体、属性、数值单位、条件、范围及时效",
+        "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+        "patterns": []
+      }
+    ]
+  },
+  "final_result": {
+    "audit": {
+      "schema_version": "2.0",
+      "skill": "xhs-note-proof",
+      "version": "1.0.0",
+      "generated_at": "2026-11-28T16:34:32+00:00",
+      "input": {
+        "title": "甲牌精华的使用记录",
+        "body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。",
+        "tags": [
+          "护肤记录"
+        ],
+        "commercial_relation": "paid_partnership",
+        "vertical": "unknown",
+        "content_type": "unknown",
+        "product": {
+          "name": "甲牌精华"
+        },
+        "evidence": [
+          {
+            "id": "E1",
+            "content": "甲牌精华的商品说明记载保湿功效。",
+            "subject": "甲牌精华",
+            "source": "本次验证的合成商品说明",
+            "url": "",
+            "publisher": "",
+            "date": "2026-11-01",
+            "valid_until": "",
+            "scope": "",
+            "conditions": "",
+            "type": ""
+          }
+        ],
+        "as_of": "2026-11-29"
+      },
+      "text": "甲牌精华的使用记录\n品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。\n护肤记录",
+      "fields": {
+        "title": {
+          "start": 0,
+          "end": 9,
+          "text": "甲牌精华的使用记录"
+        },
+        "body": {
+          "start": 10,
+          "end": 44,
+          "text": "品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。"
+        },
+        "tags": {
+          "start": 45,
+          "end": 49,
+          "text": "护肤记录"
+        }
+      },
+      "input_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+      "text_fingerprint": "ae7d7e5c7bfea1a56af8af911f006779110fe77173e54541981c3066fc8d0264",
+      "audit_id": "b63da4130da90d79bda99b32",
+      "ruleset_version": "2026.11.29.1",
+      "ruleset": {
+        "version": "2026.11.29.1",
+        "checked_at": "2026-11-29",
+        "scope": "中国大陆内容电商笔记发布前表达与材料自查；官方来源核对不等于具体内容已被认定违规",
+        "sources": [
+          {
+            "id": "SAMR-ADLAW-2021",
+            "title": "中华人民共和国广告法（2021年修正）",
+            "publisher": "国家市场监督管理总局网站",
+            "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+            "document_date": "2021-04-29",
+            "checked_at": "2026-11-29",
+            "status": "verified",
+            "summary": "商业广告应真实、可识别；数据引证及商品信息需要准确。非医疗等广告涉及疾病治疗功能需注意适用限制。",
+            "relevant_sections": [
+              "第二条",
+              "第四条",
+              "第十一条",
+              "第十四条",
+              "第十七条",
+              "第二十八条"
+            ],
+            "verification_method": "本次实际打开官方全文并核对对应内容；仅登记已核对来源和适用方向"
+          },
+          {
+            "id": "SAMR-ABSOLUTE-2023",
+            "title": "广告绝对化用语执法指南",
+            "publisher": "国家市场监督管理总局",
+            "url": "https://www.samr.gov.cn/ggjgs/tzgg/art/2023/art_183b5cb48d9e4f0dba67f9f912a913ba.html",
+            "document_date": "2023-02-25",
+            "web_published_at": "2023-03-29",
+            "checked_at": "2026-11-29",
+            "status": "verified",
+            "summary": "广告绝对化表达须结合具体语境、推销对象和适用例外整体判断；消费者个人偏好、教程序号不直接套用。",
+            "relevant_sections": [
+              "第四项至第八项"
+            ],
+            "verification_method": "本次实际读取市场监管总局原文，核对商业适用范围和例外；未推定平台处罚"
+          },
+          {
+            "id": "SAMR-CITATION-2026",
+            "title": "广告引证内容执法指南",
+            "publisher": "国家市场监督管理总局",
+            "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2026/art_8962fc1e4eb44a87b93d265af43b6940.html",
+            "document_date": "2026-06-03",
+            "web_published_at": "2026-06-12",
+            "checked_at": "2026-11-29",
+            "status": "verified",
+            "summary": "商业广告引证应与原材料意思一致，交代出处、特定条件、适用范围及有效期限；材料部分覆盖不能推成整体支持。",
+            "relevant_sections": [
+              "第三项",
+              "第六项至第九项",
+              "第十二项至第十五项"
+            ],
+            "verification_method": "本次实际读取官方公告全文并核对引证准确性、范围和时效要求"
+          }
+        ],
+        "rules": [
+          {
+            "rule_id": "XNP-A1-001",
+            "category": "A1",
+            "title": "站外联系与交易迁移信号",
+            "status": "active",
+            "source_status": "pending_verification",
+            "source_ids": [],
+            "severity": "medium",
+            "reason": "出现站外联系、外链或交易迁移表达；需结合交易动作判断",
+            "suggestion": "核对是否指向站外交易；删除不必要的站外成交引导，不以谐音、暗号继续引导",
+            "patterns": [
+              "(?:加|添加|联系|扫)[^，,。！？!?\\n]{0,8}(?:微信|vx|wechat|二维码)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|课程|咨询|领取)?",
+              "(?:微信|vx|wechat|站外|私下)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|定金)",
+              "(?:https?://|www\\.)[^\\s，,。！？!?；;]{2,160}",
+              "(?<!\\d)1[3-9]\\d{9}(?!\\d)",
+              "QQ\\s*[:：]?\\s*\\d{5,12}"
+            ]
+          },
+          {
+            "rule_id": "XNP-A2-001",
+            "category": "A2",
+            "title": "商业宣传中的绝对化与保证性表达",
+            "status": "active",
+            "source_status": "verified",
+            "source_ids": [
+              "SAMR-ADLAW-2021",
+              "SAMR-ABSOLUTE-2023"
+            ],
+            "severity": "high",
+            "reason": "含绝对化、排名或保证性表达；需审查商业属性、证据和适用例外",
+            "suggestion": "保留可支持的事实，删除保证性限定；排名须核对时间、地域、行业、来源和适用例外",
+            "patterns": [
+              "(?:保证|确保)[^，,。！？!?\\n]{0,14}(?:祛斑|淡斑|美白|见效|治愈|有效|成功|通过|减肥)",
+              "(?:100%|百分百|百分之百)(?:有效|安全|成功|无效退款|适用)",
+              "全网第一|销量第一|行业第一|全国第一|第一品牌|最有效|最安全|最佳|独家|唯一|永久根治|稳赚不赔"
+            ]
+          },
+          {
+            "rule_id": "XNP-B1-001",
+            "category": "B1",
+            "title": "商品主张与材料匹配",
+            "status": "active",
+            "source_status": "verified",
+            "source_ids": [
+              "SAMR-ADLAW-2021",
+              "SAMR-CITATION-2026"
+            ],
+            "severity": "medium",
+            "reason": "核对商品主体、属性、数值单位、条件、范围及时效",
+            "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+            "patterns": []
+          },
+          {
+            "rule_id": "XNP-B2-001",
+            "category": "B2",
+            "title": "疾病治疗及高风险专业承诺",
+            "status": "active",
+            "source_status": "verified",
+            "source_ids": [
+              "SAMR-ADLAW-2021"
+            ],
+            "severity": "high",
+            "reason": "出现疾病治疗、个体用药或结果保证表达，须核对商品类别与专业适用范围",
+            "suggestion": "移除缺乏适用依据的专业承诺；区分普通商品、医疗等特殊品类与提醒语境，必要时交专业人员复核",
+            "patterns": [
+              "治疗|治愈|根治|替代药物|降血糖|降血压|停药",
+              "保证胜诉|包赢官司|稳赚不赔|保本保收益"
+            ]
+          },
+          {
+            "rule_id": "XNP-C1-001",
+            "category": "C1",
+            "title": "夸张叙事与强结果表达建议",
+            "status": "active",
+            "source_status": "not_applicable",
+            "source_ids": [],
+            "severity": "low",
+            "reason": "观察到夸张叙事信号，仅作表达建议，不据此判定经历虚假",
+            "suggestion": "作者可补充已有真实细节，保留个人风格；不编造经历或证言",
+            "patterns": [
+              "一夜暴富|逆天改命|震惊全网|直接封神|闭眼入"
+            ]
+          },
+          {
+            "rule_id": "XNP-C2-001",
+            "category": "C2",
+            "title": "模板化与低信息量表达建议",
+            "status": "active",
+            "source_status": "not_applicable",
+            "source_ids": [],
+            "severity": "low",
+            "reason": "存在模板话术或标点堆叠；不是抄袭或违规结论",
+            "suggestion": "可补充产品规格、使用场景和已知限制；风格提示不参与自动删除",
+            "patterns": [
+              "姐妹们|谁懂啊|家人们冲|绝绝子|干货满满",
+              "[！!？?]{4,}"
+            ]
+          }
+        ]
+      },
+      "truncated": false,
+      "scan_status": "complete",
+      "claims": [
+        {
+          "id": "C1",
+          "span": "128元",
+          "start": 18,
+          "end": 22,
+          "field": "body",
+          "kind": "quantity",
+          "effect": "",
+          "attribute": "买的甲牌精华",
+          "subject": "甲牌精华",
+          "scope": [],
+          "conditions": [],
+          "quantities": [
+            {
+              "raw": "128元",
+              "dimension": "price",
+              "value": "128",
+              "unit": "元",
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "context": "品牌合作｜我花了128元买的甲牌精华",
+          "context_start": 10,
+          "requires_evidence": false,
+          "status": "not_applicable",
+          "evidence_ids": [],
+          "evidence_audit": [],
+          "reason": "128元是作者已经提供的购买细节，保持原文，不作为独立核验事实。",
+          "semantic_reviewed": true,
+          "semantic_citations": []
+        },
+        {
+          "id": "C2",
+          "span": "美白",
+          "start": 36,
+          "end": 38,
+          "field": "body",
+          "kind": "efficacy",
+          "effect": "美白",
+          "attribute": "",
+          "subject": "甲牌精华",
+          "scope": [],
+          "conditions": [],
+          "quantities": [],
+          "context": "还能美白",
+          "context_start": 34,
+          "requires_evidence": true,
+          "status": "insufficient",
+          "evidence_ids": [],
+          "evidence_audit": [
+            {
+              "evidence_id": "E1",
+              "subject": "matched",
+              "status": "insufficient",
+              "blockers": [
+                "attribute_not_covered"
+              ],
+              "quotes": [],
+              "timeliness": "dated"
+            }
+          ],
+          "material_conflict": false,
+          "reason": "E1未提及美白，不能以保湿推导美白。",
+          "semantic_reviewed": true,
+          "semantic_citations": []
+        },
+        {
+          "id": "C3",
+          "span": "保湿",
+          "start": 41,
+          "end": 43,
+          "field": "body",
+          "kind": "efficacy",
+          "effect": "保湿",
+          "attribute": "",
+          "subject": "甲牌精华",
+          "scope": [],
+          "conditions": [],
+          "quantities": [],
+          "context": "也能保湿",
+          "context_start": 39,
+          "requires_evidence": true,
+          "status": "supported",
+          "evidence_ids": [
+            "E1"
+          ],
+          "evidence_audit": [
+            {
+              "evidence_id": "E1",
+              "subject": "matched",
+              "status": "supported",
+              "blockers": [],
+              "quotes": [
+                "甲牌精华的商品说明记载保湿功效"
+              ],
+              "timeliness": "dated"
+            }
+          ],
+          "material_conflict": false,
+          "reason": "E1明确记载同一商品的保湿功效，原文没有扩展数值、人群或时间条件；仅说明材料内容匹配，不证明材料真实或权威。",
+          "semantic_reviewed": true,
+          "semantic_citations": [
+            {
+              "evidence_id": "E1",
+              "quote": "甲牌精华的商品说明记载保湿功效。"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "I-763e2e58de",
+          "category": "B1",
+          "span": "美白",
+          "start": 36,
+          "end": 38,
+          "field": "body",
+          "severity": "medium",
+          "reason": "同一商品材料E1只覆盖保湿，没有覆盖美白；属于证据不足，不据此认定虚假。",
+          "claim_ids": [
+            "C2"
+          ],
+          "rule_id": "XNP-B1-001",
+          "source_ids": [
+            "SAMR-ADLAW-2021",
+            "SAMR-CITATION-2026"
+          ],
+          "source_status": "verified",
+          "assessment_type": "risk_signal",
+          "origin": "host_model",
+          "context": "statement",
+          "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对"
+        }
+      ],
+      "semantic_review": {
+        "status": "complete",
+        "accepted": 4,
+        "rejected": [],
+        "summary": "本次实际阅读标题、正文、标签和E1：原文已声明品牌合作；128元为作者自述购买细节，应保留；E1主体与甲牌精华一致，仅记载保湿，不能支持美白；仅删除还能美白，不新增体验或功效。",
+        "notice": "当前宿主提交的语义判断已通过覆盖、输入绑定、片段与材料引用校验；不证明模型结论绝对正确",
+        "dismissed_candidates": []
+      },
+      "disclaimer": "用于内容电商发布前自查，不代表平台审核或法律结论；材料内容匹配不等于真实性、权威性已验证。",
+      "phase": "original",
+      "parent_fingerprint": null,
+      "overall_risk": "medium",
+      "evidence_summary": {
+        "contradicted": 0,
+        "insufficient": 1,
+        "not_applicable": 1,
+        "supported": 1
+      },
+      "engine": "hybrid",
+      "audit_status": "needs_material",
+      "next_actions": [
+        "补充材料或删除主张：美白"
+      ],
+      "rules": [
+        {
+          "rule_id": "XNP-B1-001",
+          "category": "B1",
+          "title": "商品主张与材料匹配",
+          "status": "active",
+          "source_status": "verified",
+          "source_ids": [
+            "SAMR-ADLAW-2021",
+            "SAMR-CITATION-2026"
+          ],
+          "severity": "medium",
+          "reason": "核对商品主体、属性、数值单位、条件、范围及时效",
+          "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+          "patterns": []
+        }
+      ]
+    },
+    "rewrite": {
+      "mode": "host_model",
+      "rejected_model_proposal": [],
+      "original_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+      "revised": {
+        "title": "甲牌精华的使用记录",
+        "body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。",
+        "tags": [
+          "护肤记录"
+        ]
+      },
+      "text": "甲牌精华的使用记录\n品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。\n护肤记录",
+      "edits": [
+        {
+          "field": "body",
+          "start": 24,
+          "end": 28,
+          "before": "还能美白",
+          "after": "",
+          "issue_ids": [
+            "I-763e2e58de"
+          ],
+          "reason": "删除无对应材料的美白主张，保留品牌合作、128元、质地清爽与材料支持的保湿。"
+        }
+      ],
+      "diff": "--- 原文\n+++ 改写\n@@ -1,3 +1,3 @@\n 甲牌精华的使用记录\n-品牌合作｜我花了128元买的甲牌精华，质地清爽，还能美白，也能保湿。\n+品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。\n 护肤记录",
+      "recheck": {
+        "status": "passed",
+        "rule_check_status": "passed",
+        "semantic_status": "complete",
+        "empty": false,
+        "violations": [],
+        "issues": [],
+        "new_issues": [],
+        "new_claims": [],
+        "audit": {
+          "schema_version": "2.0",
+          "skill": "xhs-note-proof",
+          "version": "1.0.0",
+          "generated_at": "2026-11-28T16:35:02+00:00",
+          "input": {
+            "title": "甲牌精华的使用记录",
+            "body": "品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。",
+            "tags": [
+              "护肤记录"
+            ],
+            "commercial_relation": "paid_partnership",
+            "vertical": "unknown",
+            "content_type": "unknown",
+            "product": {
+              "name": "甲牌精华"
+            },
+            "evidence": [
+              {
+                "id": "E1",
+                "content": "甲牌精华的商品说明记载保湿功效。",
+                "subject": "甲牌精华",
+                "source": "本次验证的合成商品说明",
+                "url": "",
+                "publisher": "",
+                "date": "2026-11-01",
+                "valid_until": "",
+                "scope": "",
+                "conditions": "",
+                "type": ""
+              }
+            ],
+            "as_of": "2026-11-29"
+          },
+          "text": "甲牌精华的使用记录\n品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。\n护肤记录",
+          "fields": {
+            "title": {
+              "start": 0,
+              "end": 9,
+              "text": "甲牌精华的使用记录"
+            },
+            "body": {
+              "start": 10,
+              "end": 39,
+              "text": "品牌合作｜我花了128元买的甲牌精华，质地清爽，也能保湿。"
+            },
+            "tags": {
+              "start": 40,
+              "end": 44,
+              "text": "护肤记录"
+            }
+          },
+          "input_fingerprint": "2cf5a987dd55f06f68bb2f65dce301046b7fff1d88cb1be7bfbc6f15ff096abb",
+          "text_fingerprint": "de57aad2b242d19590f60a82c188c5a447f9f810b9e4455bb60e8cf9a9589ac6",
+          "audit_id": "ee698879ed31f4d7cf3ad15e",
+          "ruleset_version": "2026.11.29.1",
+          "ruleset": {
+            "version": "2026.11.29.1",
+            "checked_at": "2026-11-29",
+            "scope": "中国大陆内容电商笔记发布前表达与材料自查；官方来源核对不等于具体内容已被认定违规",
+            "sources": [
+              {
+                "id": "SAMR-ADLAW-2021",
+                "title": "中华人民共和国广告法（2021年修正）",
+                "publisher": "国家市场监督管理总局网站",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+                "document_date": "2021-04-29",
+                "checked_at": "2026-11-29",
+                "status": "verified",
+                "summary": "商业广告应真实、可识别；数据引证及商品信息需要准确。非医疗等广告涉及疾病治疗功能需注意适用限制。",
+                "relevant_sections": [
+                  "第二条",
+                  "第四条",
+                  "第十一条",
+                  "第十四条",
+                  "第十七条",
+                  "第二十八条"
+                ],
+                "verification_method": "本次实际打开官方全文并核对对应内容；仅登记已核对来源和适用方向"
+              },
+              {
+                "id": "SAMR-ABSOLUTE-2023",
+                "title": "广告绝对化用语执法指南",
+                "publisher": "国家市场监督管理总局",
+                "url": "https://www.samr.gov.cn/ggjgs/tzgg/art/2023/art_183b5cb48d9e4f0dba67f9f912a913ba.html",
+                "document_date": "2023-02-25",
+                "web_published_at": "2023-03-29",
+                "checked_at": "2026-11-29",
+                "status": "verified",
+                "summary": "广告绝对化表达须结合具体语境、推销对象和适用例外整体判断；消费者个人偏好、教程序号不直接套用。",
+                "relevant_sections": [
+                  "第四项至第八项"
+                ],
+                "verification_method": "本次实际读取市场监管总局原文，核对商业适用范围和例外；未推定平台处罚"
+              },
+              {
+                "id": "SAMR-CITATION-2026",
+                "title": "广告引证内容执法指南",
+                "publisher": "国家市场监督管理总局",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2026/art_8962fc1e4eb44a87b93d265af43b6940.html",
+                "document_date": "2026-06-03",
+                "web_published_at": "2026-06-12",
+                "checked_at": "2026-11-29",
+                "status": "verified",
+                "summary": "商业广告引证应与原材料意思一致，交代出处、特定条件、适用范围及有效期限；材料部分覆盖不能推成整体支持。",
+                "relevant_sections": [
+                  "第三项",
+                  "第六项至第九项",
+                  "第十二项至第十五项"
+                ],
+                "verification_method": "本次实际读取官方公告全文并核对引证准确性、范围和时效要求"
+              }
+            ],
+            "rules": [
+              {
+                "rule_id": "XNP-A1-001",
+                "category": "A1",
+                "title": "站外联系与交易迁移信号",
+                "status": "active",
+                "source_status": "pending_verification",
+                "source_ids": [],
+                "severity": "medium",
+                "reason": "出现站外联系、外链或交易迁移表达；需结合交易动作判断",
+                "suggestion": "核对是否指向站外交易；删除不必要的站外成交引导，不以谐音、暗号继续引导",
+                "patterns": [
+                  "(?:加|添加|联系|扫)[^，,。！？!?\\n]{0,8}(?:微信|vx|wechat|二维码)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|课程|咨询|领取)?",
+                  "(?:微信|vx|wechat|站外|私下)[^，,。！？!?\\n]{0,12}(?:购买|下单|付款|转账|定金)",
+                  "(?:https?://|www\\.)[^\\s，,。！？!?；;]{2,160}",
+                  "(?<!\\d)1[3-9]\\d{9}(?!\\d)",
+                  "QQ\\s*[:：]?\\s*\\d{5,12}"
+                ]
+              },
+              {
+                "rule_id": "XNP-A2-001",
+                "category": "A2",
+                "title": "商业宣传中的绝对化与保证性表达",
+                "status": "active",
+                "source_status": "verified",
+                "source_ids": [
+                  "SAMR-ADLAW-2021",
+                  "SAMR-ABSOLUTE-2023"
+                ],
+                "severity": "high",
+                "reason": "含绝对化、排名或保证性表达；需审查商业属性、证据和适用例外",
+                "suggestion": "保留可支持的事实，删除保证性限定；排名须核对时间、地域、行业、来源和适用例外",
+                "patterns": [
+                  "(?:保证|确保)[^，,。！？!?\\n]{0,14}(?:祛斑|淡斑|美白|见效|治愈|有效|成功|通过|减肥)",
+                  "(?:100%|百分百|百分之百)(?:有效|安全|成功|无效退款|适用)",
+                  "全网第一|销量第一|行业第一|全国第一|第一品牌|最有效|最安全|最佳|独家|唯一|永久根治|稳赚不赔"
+                ]
+              },
+              {
+                "rule_id": "XNP-B1-001",
+                "category": "B1",
+                "title": "商品主张与材料匹配",
+                "status": "active",
+                "source_status": "verified",
+                "source_ids": [
+                  "SAMR-ADLAW-2021",
+                  "SAMR-CITATION-2026"
+                ],
+                "severity": "medium",
+                "reason": "核对商品主体、属性、数值单位、条件、范围及时效",
+                "suggestion": "补充同一商品的相关材料；不足仅标缺证，明确冲突再修正；材料真实和权威性仍需人工核对",
+                "patterns": []
+              },
+              {
+                "rule_id": "XNP-B2-001",
+                "category": "B2",
+                "title": "疾病治疗及高风险专业承诺",
+                "status": "active",
+                "source_status": "verified",
+                "source_ids": [
+                  "SAMR-ADLAW-2021"
+                ],
+                "severity": "high",
+                "reason": "出现疾病治疗、个体用药或结果保证表达，须核对商品类别与专业适用范围",
+                "suggestion": "移除缺乏适用依据的专业承诺；区分普通商品、医疗等特殊品类与提醒语境，必要时交专业人员复核",
+                "patterns": [
+                  "治疗|治愈|根治|替代药物|降血糖|降血压|停药",
+                  "保证胜诉|包赢官司|稳赚不赔|保本保收益"
+                ]
+              },
+              {
+                "rule_id": "XNP-C1-001",
+                "category": "C1",
+                "title": "夸张叙事与强结果表达建议",
+                "status": "active",
+                "source_status": "not_applicable",
+                "source_ids": [],
+                "severity": "low",
+                "reason": "观察到夸张叙事信号，仅作表达建议，不据此判定经历虚假",
+                "suggestion": "作者可补充已有真实细节，保留个人风格；不编造经历或证言",
+                "patterns": [
+                  "一夜暴富|逆天改命|震惊全网|直接封神|闭眼入"
+                ]
+              },
+              {
+                "rule_id": "XNP-C2-001",
+                "category": "C2",
+                "title": "模板化与低信息量表达建议",
+                "status": "active",
+                "source_status": "not_applicable",
+                "source_ids": [],
+                "severity": "low",
+                "reason": "存在模板话术或标点堆叠；不是抄袭或违规结论",
+                "suggestion": "可补充产品规格、使用场景和已知限制；风格提示不参与自动删除",
+                "patterns": [
+                  "姐妹们|谁懂啊|家人们冲|绝绝子|干货满满",
+                  "[！!？?]{4,}"
+                ]
+              }
+            ]
+          },
+          "truncated": false,
+          "scan_status": "complete",
+          "claims": [
+            {
+              "id": "C1",
+              "span": "128元",
+              "start": 18,
+              "end": 22,
+              "field": "body",
+              "kind": "quantity",
+              "effect": "",
+              "attribute": "买的甲牌精华",
+              "subject": "甲牌精华",
+              "scope": [],
+              "conditions": [],
+              "quantities": [
+                {
+                  "raw": "128元",
+                  "dimension": "price",
+                  "value": "128",
+                  "unit": "元",
+                  "start": 0,
+                  "end": 4
+                }
+              ],
+              "context": "品牌合作｜我花了128元买的甲牌精华",
+              "context_start": 10,
+              "requires_evidence": false,
+              "status": "not_applicable",
+              "evidence_ids": [],
+              "evidence_audit": [],
+              "reason": "作者自述的原有购买价格保持128元，没有新增或改动。",
+              "semantic_reviewed": true,
+              "semantic_citations": []
+            },
+            {
+              "id": "C2",
+              "span": "保湿",
+              "start": 36,
+              "end": 38,
+              "field": "body",
+              "kind": "efficacy",
+              "effect": "保湿",
+              "attribute": "",
+              "subject": "甲牌精华",
+              "scope": [],
+              "conditions": [],
+              "quantities": [],
+              "context": "也能保湿",
+              "context_start": 34,
+              "requires_evidence": true,
+              "status": "supported",
+              "evidence_ids": [
+                "E1"
+              ],
+              "evidence_audit": [
+                {
+                  "evidence_id": "E1",
+                  "subject": "matched",
+                  "status": "supported",
+                  "blockers": [],
+                  "quotes": [
+                    "甲牌精华的商品说明记载保湿功效"
+                  ],
+                  "timeliness": "dated"
+                }
+              ],
+              "material_conflict": false,
+              "reason": "改写版仅保留E1记载的同一商品保湿功效，未增加时间、人群或量化效果；材料真实性与权威性仍未独立核验。",
+              "semantic_reviewed": true,
+              "semantic_citations": [
+                {
+                  "evidence_id": "E1",
+                  "quote": "甲牌精华的商品说明记载保湿功效。"
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "semantic_review": {
+            "status": "complete",
+            "accepted": 2,
+            "rejected": [],
+            "summary": "已重新阅读改写后的标题、正文、标签和E1。美白断言已移除，未替换为另一功效；品牌合作、128元和质地清爽保留；保湿与E1同一商品的记载一致；未新增数量、资质、经历、联系方式或商业属性伪装，本次范围内未发现待处理项。",
+            "notice": "当前宿主提交的语义判断已通过覆盖、输入绑定、片段与材料引用校验；不证明模型结论绝对正确",
+            "dismissed_candidates": []
+          },
+          "disclaimer": "用于内容电商发布前自查，不代表平台审核或法律结论；材料内容匹配不等于真实性、权威性已验证。",
+          "phase": "recheck",
+          "parent_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+          "overall_risk": "low",
+          "evidence_summary": {
+            "contradicted": 0,
+            "insufficient": 0,
+            "not_applicable": 1,
+            "supported": 1
+          },
+          "engine": "hybrid",
+          "audit_status": "complete",
+          "next_actions": [],
+          "rules": []
+        },
+        "notice": "本次审查范围内的复检已完成，未发现待处理项；不代表平台通过",
+        "parent_fingerprint": "e7a52c8e6308a1bc3259e5efe5f1d92873400a07e4b4b5a392522a6c8173d8c5",
+        "revised_fingerprint": "2cf5a987dd55f06f68bb2f65dce301046b7fff1d88cb1be7bfbc6f15ff096abb"
+      },
+      "notice": "本次审查范围内的复检已完成，未发现待处理项；不代表平台通过",
+      "changed_characters": 4
+    }
+  }
+}
